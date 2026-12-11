@@ -6,7 +6,7 @@ on:
     - '**'
     # If your git repository has the TeachBook or Jupyter Book v1 within some-subfolder next to
     # unrelated files, you can make this run only if a file within that specific
-    # folder (or the workflow file itself) has been modified.
+    # folder	or the workflow file itself	has been modified.
     #
     paths:
     - book/**

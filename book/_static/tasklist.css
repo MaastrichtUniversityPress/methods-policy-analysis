@@ -1,0 +1,11 @@
+/* Task lists ('- [ ]'): show the checkbox in place of the bullet */
+ul.contains-task-list,
+li.task-list-item {
+    list-style: none;
+}
+
+/* Move the checkbox into the space the bullet used */
+input.task-list-item-checkbox {
+    margin: 0 0.2em 0.25em -1.4em;
+    vertical-align: middle;
+}
